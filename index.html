@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cosmos Roofing | Family Owned Roofing in Mountain View, CA Since 1975 (Concept)</title>
+<meta name="description" content="Concept homepage mockup for Cosmos Roofing, a 3rd generation, family owned residential and commercial roofing contractor in Mountain View, California.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+    :root{
+    --body-font:'Inter',system-ui,sans-serif; --head-font:'Montserrat',system-ui,sans-serif;
+    --dark:#1c1f24; --dark-2:#23272e; --panel:#2c313a; --header-bg:rgba(28,31,36,.96);
+    --accent:#c8551b; --accent-2:#f08a4b; --accent-dark:#a3420f; --accent-line:rgba(240,138,75,.5); --btn-ink:#fff;
+    --cream:#f3f0ec; --paper:#faf8f6; --ink:#1f2226; --muted:#5f636a; --about-ink:#363a40; --line:rgba(28,31,36,.12);
+    --on-dark:#e4e6e8; --on-dark-soft:#a9adb4; --tint:#fbe8dc; --tint-line:#f3cdb6;
+    --hero-bg:radial-gradient(1100px 600px at 85% 0%,#4a2a1a 0%,#23272e 45%,#141619 100%); --footer-bg:#101215;
+  }
+  .brand strong{letter-spacing:.03em;text-transform:uppercase}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body-font);color:var(--ink);background:var(--paper);line-height:1.65}
+  h1,h2,h3{font-family:var(--head-font);line-height:1.15}
+  a{color:inherit}
+  img,svg{max-width:100%}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  .concept{background:#fff4cc;color:#5a4300;font-size:.82rem;font-weight:700;text-align:center;padding:7px 16px;letter-spacing:.02em}
+  .topbar{background:var(--dark);color:var(--on-dark-soft);font-size:.84rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .topbar a{text-decoration:none;font-weight:700;color:#fff}
+  header.site{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .mark{width:44px;height:44px;border-radius:50%;background:var(--accent);display:grid;place-items:center;flex:none}
+  .brand strong{display:block;font-size:1.25rem;color:#fff;line-height:1.1;letter-spacing:.02em}
+  .brand strong span{color:var(--accent-2)}
+  .brand small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-soft);font-weight:700}
+  .nav-links{display:flex;gap:26px;font-weight:700;font-size:.92rem}
+  .nav-links a{text-decoration:none;color:var(--on-dark)}
+  .nav-links a:hover{color:var(--accent-2)}
+  .btn{white-space:nowrap;display:inline-block;padding:13px 22px;border-radius:6px;font-weight:700;text-decoration:none;font-size:.95rem;border:none;cursor:pointer;font-family:inherit}
+  .btn-accent{background:var(--accent);color:var(--btn-ink)}
+  .btn-accent:hover{background:var(--accent-dark)}
+  .btn-outline{border:2px solid rgba(255,255,255,.7);color:#fff}
+  @media (max-width:860px){.nav-links{display:none}}
+  @media (max-width:480px){.nav .btn{padding:10px 14px;font-size:.86rem}.brand strong{font-size:1.1rem}}
+
+  .hero{background:var(--hero-bg);color:#fff;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;padding:84px 0 80px;position:relative;z-index:2}
+  .eyebrow{display:inline-block;font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-2);border:1px solid var(--accent-line);padding:6px 14px;border-radius:999px;margin-bottom:20px}
+  .hero h1{font-size:clamp(2.3rem,4.8vw,3.6rem);margin-bottom:20px;color:#fff}
+  .hero h1 em{font-style:normal;color:var(--accent-2)}
+  .hero p.lede{font-size:1.12rem;color:var(--on-dark);max-width:54ch;margin-bottom:30px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-art{border-radius:18px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.1);line-height:0}
+  @media (max-width:880px){.hero-grid{grid-template-columns:1fr;padding:56px 0}.hero-art{max-width:560px}}
+
+  .stats{background:#fff;border-bottom:1px solid var(--line)}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);text-align:center}
+  .stats-grid div{padding:26px 12px}
+  .stats-grid div+div{border-left:1px solid var(--line)}
+  .stats .big{font-family:var(--head-font);font-size:1.9rem;font-weight:700;color:var(--accent-dark)}
+  .stats .lbl{font-size:.84rem;color:var(--muted);margin-top:2px}
+  @media (max-width:700px){.stats-grid{grid-template-columns:repeat(2,1fr)}.stats-grid div:nth-child(3){border-left:none}.stats-grid div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+  section{padding:84px 0}
+  .sec-head{max-width:680px;margin-bottom:40px}
+  .kicker{font-size:.78rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-dark);margin-bottom:10px}
+  .sec-head h2{font-size:clamp(1.8rem,3.2vw,2.5rem);margin-bottom:12px;color:var(--dark)}
+  .sec-head p{color:var(--muted)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;transition:transform .15s,box-shadow .15s}
+  .svc:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.1)}
+  .svc .ico{width:48px;height:48px;border-radius:12px;background:var(--tint);display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px}
+  .svc h3{font-size:1.2rem;margin-bottom:8px;color:var(--dark)}
+  .svc p{color:var(--muted);font-size:.95rem}
+  .more{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--tint);border:1px solid var(--tint-line);color:var(--accent-dark);border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:700}
+  @media (max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:600px){.svc-grid{grid-template-columns:1fr}}
+
+  .process{background:var(--dark);color:var(--on-dark)}
+  .process .sec-head h2{color:#fff}
+  .process .sec-head p{color:var(--on-dark-soft)}
+  .process .kicker{color:var(--accent-2)}
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+  .steps.four{grid-template-columns:repeat(4,1fr)}
+  .step{background:var(--panel);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:24px}
+  .step .num{width:40px;height:40px;border-radius:50%;background:var(--accent);color:var(--btn-ink);display:grid;place-items:center;font-weight:900;margin-bottom:16px}
+  .step h3{color:#fff;font-size:1.15rem;margin-bottom:8px}
+  .step p{font-size:.93rem;color:var(--on-dark-soft)}
+  @media (max-width:1000px){.steps,.steps.four{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.steps,.steps.four{grid-template-columns:1fr}}
+
+  .about{background:var(--cream)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+  .about p{color:var(--about-ink);margin-bottom:14px}
+  .about h2{font-size:clamp(1.8rem,3.2vw,2.4rem);margin-bottom:16px;color:var(--dark)}
+  .about-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:0 16px 40px rgba(0,0,0,.06)}
+  .about-panel h3{font-size:1.35rem;margin-bottom:16px;color:var(--dark)}
+  .about-panel ul{list-style:none}
+  .about-panel li{padding:11px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;font-size:.95rem}
+  .about-panel li:last-child{border-bottom:none}
+  .about-panel li span:last-child{font-weight:700;text-align:right}
+  @media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+  .contact{background:var(--dark-2);color:#fff}
+  .contact h2{color:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .contact .sec-head p{color:var(--on-dark-soft)}
+  .contact .kicker{color:var(--accent-2)}
+  .contact-list{list-style:none;margin-top:8px}
+  .contact-list li{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+  .contact-list small{display:block;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--on-dark-soft);font-weight:700}
+  .contact-list a,.contact-list span.v{font-size:1.1rem;font-weight:700;text-decoration:none}
+  .form-box{background:#fff;color:var(--ink);border-radius:18px;padding:30px}
+  .form-box h3{font-size:1.4rem;margin-bottom:6px;color:var(--dark)}
+  .demo-note{font-size:.84rem;color:#7a5a00;background:#fff3cc;border-radius:8px;padding:8px 12px;margin-bottom:16px;font-weight:700}
+  .form-box label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin:12px 0 5px}
+  .form-box input,.form-box select,.form-box textarea{width:100%;padding:11px 12px;border:1px solid #cfd4cc;border-radius:8px;font:inherit;font-size:.95rem;background:#fbfcf9}
+  .form-box textarea{min-height:90px;resize:vertical}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form-box .btn{width:100%;margin-top:18px}
+  .form-msg{display:none;margin-top:12px;font-size:.9rem;color:var(--accent-dark);font-weight:700}
+  @media (max-width:860px){.contact-grid{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+  footer{background:var(--footer-bg);color:var(--on-dark-soft);font-size:.88rem;padding:28px 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  footer a{color:var(--on-dark)}
+
+
+  .reviews{background:#fff}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .rev{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;gap:12px}
+  .rev .stars{color:#e0a100;letter-spacing:.1em;font-size:1.05rem}
+  .rev blockquote{color:var(--about-ink);font-size:.97rem}
+  .rev cite{font-style:normal;font-size:.84rem;color:var(--muted);font-weight:700;margin-top:auto}
+  .rev-note{margin-top:22px;font-size:.84rem;color:var(--muted)}
+  @media (max-width:900px){.rev-grid{grid-template-columns:1fr}}
+  .areas{background:var(--cream)}
+  .areas .more{margin-top:0}
+</style>
+
+</head>
+<body>
+<div class="concept">Concept homepage mockup prepared by Forsyth Web Design. This is a demo, not the official Cosmos Roofing website.</div>
+<div class="topbar"><div class="wrap"><span>2541 Leghorn Street, Suite 7, Mountain View, CA 94043 · Family owned since 1975 · License #785441</span><span>Call <a href="tel:+16509697663">(650) 969-7663</a></span></div></div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 12 4l9 8"/><path d="M6 10v9h12v-9"/></svg></span><span><strong>Cosmos <span>Roofing</span></strong><small>Mountain View · Santa Clara &amp; San Mateo Counties</small></span></a>
+    <nav class="nav-links"><a href="#services">Roofing</a><a href="#why">Why Cosmos</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Free Estimate</a></nav>
+    <a class="btn btn-accent" href="tel:+16509697663">Call (650) 969-7663</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Family owned · 3rd generation · Since 1975</span>
+      <h1>Residential and commercial roofing with a <em>commitment to excellence</em>.</h1>
+      <p class="lede">Cosmos Roofing is a 3rd generation, family owned roofing contractor in Mountain View, serving Santa Clara and San Mateo Counties. One of the three owners estimates every roof bid and is on site to personally supervise every roof.</p>
+      <div class="cta-row">
+        <a class="btn btn-accent" href="#contact">Get a free estimate</a>
+        <a class="btn btn-outline" href="tel:+16509697663">Call (650) 969-7663</a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 560 420" xmlns="http://www.w3.org/2000/svg" role="img">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc3e6"/><stop offset="1" stop-color="#e3f1fa"/></linearGradient>
+          <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b5532a"/><stop offset="1" stop-color="#7d3416"/></linearGradient>
+        </defs>
+        <rect width="560" height="420" fill="url(#sky)"/>
+        <circle cx="480" cy="78" r="34" fill="#fff3bf"/>
+        <path d="M40 230 L280 80 L520 230 L520 250 L280 100 L40 250 Z" fill="#5a2a14"/>
+        <path d="M60 235 L280 98 L500 235 Z" fill="url(#roof)"/>
+        <g stroke="#6b2f16" stroke-width="2" opacity=".55">
+          <path d="M100 225 L280 112"/><path d="M140 225 L280 137"/><path d="M180 225 L280 162"/><path d="M220 225 L280 187"/>
+          <path d="M460 225 L280 112"/><path d="M420 225 L280 137"/><path d="M380 225 L280 162"/><path d="M340 225 L280 187"/>
+          <path d="M70 205 H490" opacity=".6"/><path d="M110 180 H450" opacity=".6"/><path d="M150 155 H410" opacity=".6"/><path d="M190 130 H370" opacity=".6"/>
+        </g>
+        <rect x="80" y="235" width="400" height="135" fill="#efe9e1"/>
+        <rect x="115" y="265" width="70" height="55" fill="#9fc4dc"/>
+        <rect x="375" y="265" width="70" height="55" fill="#9fc4dc"/>
+        <rect x="245" y="270" width="70" height="100" fill="#6b4b33"/>
+        <rect x="0" y="368" width="560" height="52" fill="#6aa050"/>
+        <g transform="translate(44 322)">
+          <rect width="200" height="64" rx="32" fill="#c8551b"/>
+          <text x="100" y="29" text-anchor="middle" font-family="Montserrat,Arial" font-size="15" font-weight="800" fill="#fff">20 YEAR GUARANTEE</text>
+          <text x="100" y="49" text-anchor="middle" font-family="Montserrat,Arial" font-size="12" font-weight="600" fill="#ffe9dc">on residential roofing products</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap stats-grid">
+    <div><div class="big">1975</div><div class="lbl">Family owned and operated since</div></div>
+    <div><div class="big">3rd</div><div class="lbl">Generation of roofing</div></div>
+    <div><div class="big">12,000</div><div class="lbl">Roofing installations, all product types</div></div>
+    <div><div class="big">20 Year</div><div class="lbl">Transferable residential guarantee</div></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Roofing products &amp; services</div>
+      <h2>Re-roof with complete confidence</h2>
+      <p>Cosmos Roofing re-roofs several hundred roofs each year using top quality materials and journeymen installations, for homes and businesses across Santa Clara and San Mateo Counties.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc"><div class="ico">🏠</div><h3>Composition Shingle</h3><p>Composition and high profile shingle roofing installed with careful attention to every phase of the installation.</p></div>
+      <div class="svc"><div class="ico">🧱</div><h3>Tile, Concrete &amp; Clay</h3><p>Concrete, clay and steel tile roofing, with an extensive list of references for all product types.</p></div>
+      <div class="svc"><div class="ico">🌲</div><h3>Wood Shingle &amp; Shake</h3><p>Wood shingle and shake roofing, plus synthetic options that capture the same classic look.</p></div>
+      <div class="svc"><div class="ico">🏢</div><h3>Flat &amp; Low-Slope Roofs</h3><p>Tar and gravel, modified bitumen and thermal membrane systems, including Eichler and flat roof work with thermal capsheet.</p></div>
+      <div class="svc"><div class="ico">🌡️</div><h3>Foam Roofing &amp; Insulation</h3><p>Foam insulation roofing systems for residential and commercial buildings.</p></div>
+      <div class="svc"><div class="ico">🌧️</div><h3>Gutters</h3><p>Gutter installation to go with your new roof, so water is carried away from your home.</p></div>
+    </div>
+    <div class="more" aria-label="More roofing types">
+      <span class="chip">Residential</span><span class="chip">Commercial</span><span class="chip">Synthetics</span><span class="chip">Steel Roofing</span><span class="chip">Eichler Specialists</span>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Why homeowners choose Cosmos</div>
+      <h2>Owners on every job, and a guarantee that stays with the house</h2>
+      <p>No estimators or commissioned sales people. One of the three owners always estimates each roof bid and personally supervises each roof.</p>
+    </div>
+    <div class="steps four">
+      <div class="step"><div class="num">1</div><h3>Owner estimate</h3><p>One of the three owners estimates each and every roof bid.</p></div>
+      <div class="step"><div class="num">2</div><h3>Owner supervision</h3><p>An owner is on site to personally supervise each and every roof.</p></div>
+      <div class="step"><div class="num">3</div><h3>20 year guarantee</h3><p>A 20 year guarantee on all residential roofing products, labor and materials (10 year on commercial), in addition to manufacturer guarantees.</p></div>
+      <div class="step"><div class="num">4</div><h3>Transferable</h3><p>The original roofing guarantee can be transferred to the new owner for the balance of the term if you sell your home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="kicker">About Cosmos Roofing</div>
+      <h2>Three generations of "Commitment to Excellence"</h2>
+      <p>Cosmos Roofing is family owned and operated, and the 3rd generation of providing quality residential and commercial roofing. Since 1975, the mission of "Commitment to Excellence" continues with each and every roofing project.</p>
+      <p>Cosmos Roofing has earned an A+ rating from the Better Business Bureau and Consumers' Checkbook, is a member of several state and national roofing organizations, and is fully licensed by the State of California, bonded and insured.</p>
+    </div>
+    <div class="about-panel">
+      <h3>At a glance</h3>
+      <ul>
+        <li><span>Founded</span><span>1975, family owned</span></li>
+        <li><span>Generation</span><span>3rd generation</span></li>
+        <li><span>Service area</span><span>Santa Clara &amp; San Mateo Counties</span></li>
+        <li><span>Hours</span><span>Mon–Fri 8:00 am – 5:00 pm</span></li>
+        <li><span>License</span><span>CA #785441</span></li>
+        <li><span>Address</span><span>2541 Leghorn St, Suite 7, Mountain View</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">What customers say</div>
+      <h2>Rated 4.5 stars on Yelp</h2>
+      <p>Cosmos Roofing has a 4.5 star rating from about 157 Yelp reviews.</p>
+    </div>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><blockquote>"First time replacing a roof and Cosmos did a great job! Quick and easy communication, and they were super efficient at completing the work with minimal disruption."</blockquote><cite>Grace T. · Yelp review, May 2025</cite></div>
+      <div class="rev"><div class="stars">★★★★★</div><blockquote>"These guys were recommended to me from a friend and we found them to be really good. Their guys were there on time and got our roof knocked out in about 3.5 days."</blockquote><cite>Robert B. · Yelp review, August 2025</cite></div>
+      <div class="rev"><div class="stars">★★★★★</div><blockquote>"I did a whole re-roofing with Cosmos Roofing. I quoted several top-rated companies and Cosmos has the most competitive pricing and the price gap is pretty big."</blockquote><cite>Kai K. · Yelp review, February 2026</cite></div>
+    </div>
+    <p class="rev-note">Public Yelp reviews as shown on Yahoo Local. Excerpts shortened for this concept.</p>
+  </div>
+</section>
+
+<section class="areas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Service area</div>
+      <h2>Serving Santa Clara &amp; San Mateo Counties</h2>
+    </div>
+    <div class="more">
+      <span class="chip">Mountain View</span><span class="chip">Palo Alto</span><span class="chip">Los Altos</span><span class="chip">Sunnyvale</span><span class="chip">Cupertino</span><span class="chip">Santa Clara</span><span class="chip">San Jose</span><span class="chip">Los Gatos</span><span class="chip">Saratoga</span><span class="chip">Campbell</span><span class="chip">Menlo Park</span><span class="chip">Atherton</span><span class="chip">Woodside</span><span class="chip">Portola Valley</span><span class="chip">San Mateo</span><span class="chip">Belmont</span><span class="chip">San Carlos</span><span class="chip">Burlingame</span><span class="chip">Hillsborough</span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="sec-head" style="margin-bottom:10px">
+        <div class="kicker">Free estimate</div>
+        <h2>Request your free roofing estimate</h2>
+        <p>Call or email to schedule a free estimate with one of the owners.</p>
+      </div>
+      <ul class="contact-list">
+        <li><small>Phone</small><a href="tel:+16509697663">(650) 969-7663</a></li>
+        <li><small>Email</small><a href="mailto:info@cosmosroofing.com">info@cosmosroofing.com</a></li>
+        <li><small>Address</small><span class="v">2541 Leghorn Street, Suite 7, Mountain View, CA 94043</span></li>
+        <li><small>Hours</small><span class="v">Monday – Friday, 8:00 am – 5:00 pm</span></li>
+      </ul>
+    </div>
+    <form class="form-box" id="quote" novalidate>
+      <h3>Free estimate request</h3>
+      <div class="demo-note">Demo form for this concept mockup. Nothing you enter is sent or stored.</div>
+      <div class="row2">
+        <div><label for="n">Full name</label><input id="n" name="name" type="text" autocomplete="off"></div>
+        <div><label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="off"></div>
+      </div>
+      <label for="s">What do you need?</label>
+      <select id="s" name="service"><option>Roof replacement</option><option>Roof repair</option><option>Tile roofing</option><option>Flat / low-slope roof</option><option>Wood shingle or shake</option><option>Gutters</option><option>Commercial roofing</option><option>Other</option></select>
+      <label for="m">Tell us about your roof</label>
+      <textarea id="m" name="message"></textarea>
+      <button class="btn btn-accent" type="submit">Request free estimate</button>
+      <div class="form-msg" id="msg" role="status">Thanks! This is a demo form, so your request was not sent. Please call (650) 969-7663 instead.</div>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2027 Cosmos Roofing · Mountain View, CA · License #785441</span>
+    <span>Concept mockup by <a href="https://forsythwebdesign.com">Forsyth Web Design</a>. Not the official Cosmos Roofing website.</span>
+  </div>
+</footer>
+<script>
+  document.getElementById('quote').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('msg').style.display = 'block';
+  });
+</script>
+</body>
+</html>
